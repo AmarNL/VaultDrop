@@ -1,5 +1,7 @@
 # VaultDrop
 
+> **Guide & Preview:** [amarnl.github.io/guides/vaultdrop.html](https://amarnl.github.io/guides/vaultdrop.html) · **Hub:** [amarnl.github.io](https://amarnl.github.io/)
+
 > **Status:** v0.1.0 Working CLI (pure Python 3.12 stdlib, zero external dependencies)
 
 Zero-cloud local/LAN file sharing. Serves a PIN-protected, download-limited, auto-expiring HTTP download link over your local network with SHA-256 integrity verification.
